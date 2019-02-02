@@ -1,5 +1,3 @@
-# Idle Notification via Brightness
-
 ## Using [xbacklight](https://www.x.org/archive/X11R7.5/doc/man/man1/xbacklight.1.html)
 ```bash
 export XBACKLIGHT_RESTORE_FILE=$HOME/.cache/brightness
